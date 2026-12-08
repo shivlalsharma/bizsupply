@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" fill="none">
+  <rect width="400" height="300" fill="#F0F9FF"/>
+  <rect x="110" y="65" width="180" height="170" rx="16" fill="#FFFFFF" stroke="#BAE6FD" stroke-width="2"/>
+  <path d="M150 205L225 95L245 110L170 220L145 225L150 205Z" fill="#0B1F3A"/>
+  <path d="M225 95L238 80L258 95L245 110L225 95Z" fill="#2563EB"/>
+  <rect x="145" y="232" width="110" height="6" rx="3" fill="#93C5FD"/>
+  <text x="200" y="266" text-anchor="middle" fill="#0B1F3A" font-family="sans-serif" font-size="14" font-weight="700">WRITING INSTRUMENTS</text>
+</svg>

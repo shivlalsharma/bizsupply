@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" fill="none">
+  <rect width="400" height="300" fill="#F8FAFC"/>
+  <rect x="85" y="65" width="230" height="150" rx="10" fill="#FFFFFF" stroke="#0B1F3A" stroke-width="6"/>
+  <path d="M115 110H245M115 140H210" stroke="#2563EB" stroke-width="5" stroke-linecap="round"/>
+  <rect x="145" y="215" width="110" height="10" rx="4" fill="#64748B"/>
+  <text x="200" y="258" text-anchor="middle" fill="#0B1F3A" font-family="sans-serif" font-size="13" font-weight="700">BOARDS &amp; PRESENTATION</text>
+</svg>

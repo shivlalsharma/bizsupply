@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" fill="none">
+  <rect width="400" height="300" fill="#EFF6FF"/>
+  <rect x="95" y="55" width="210" height="190" rx="12" fill="#FFFFFF" stroke="#BFDBFE" stroke-width="2"/>
+  <rect x="120" y="80" width="160" height="140" rx="6" fill="#DBEAFE"/>
+  <rect x="135" y="95" width="130" height="110" rx="4" fill="#FFFFFF"/>
+  <text x="200" y="145" text-anchor="middle" fill="#0B1F3A" font-family="sans-serif" font-size="22" font-weight="700">A4 80 GSM</text>
+  <text x="200" y="172" text-anchor="middle" fill="#2563EB" font-family="sans-serif" font-size="13" font-weight="600">500 SHEETS / REAM</text>
+</svg>

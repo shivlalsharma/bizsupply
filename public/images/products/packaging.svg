@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" fill="none">
+  <rect width="400" height="300" fill="#ECFEFF"/>
+  <rect x="115" y="65" width="170" height="170" rx="14" fill="#FFFFFF" stroke="#A5F3FC" stroke-width="2"/>
+  <path d="M130 140L200 100L270 140V205L200 245L130 205V140Z" fill="#D97706" fill-opacity="0.2" stroke="#B45309" stroke-width="3"/>
+  <path d="M130 140L200 180L270 140M200 180V245" stroke="#B45309" stroke-width="3"/>
+  <text x="200" y="268" text-anchor="middle" fill="#0F172A" font-family="sans-serif" font-size="13" font-weight="700">PACKAGING &amp; TAPES</text>
+</svg>
